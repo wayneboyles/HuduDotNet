@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HuduDotNet", "src\HuduDotNet\HuduDotNet.csproj", "{7420A854-6EBA-4018-8264-0C619AB6ACA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HuduDotNet.Tests", "tests\HuduDotNet.Tests\HuduDotNet.Tests.csproj", "{74257E36-4FFA-41EC-AF3D-05A2A74A17E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7420A854-6EBA-4018-8264-0C619AB6ACA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7420A854-6EBA-4018-8264-0C619AB6ACA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7420A854-6EBA-4018-8264-0C619AB6ACA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7420A854-6EBA-4018-8264-0C619AB6ACA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74257E36-4FFA-41EC-AF3D-05A2A74A17E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74257E36-4FFA-41EC-AF3D-05A2A74A17E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74257E36-4FFA-41EC-AF3D-05A2A74A17E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74257E36-4FFA-41EC-AF3D-05A2A74A17E5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
