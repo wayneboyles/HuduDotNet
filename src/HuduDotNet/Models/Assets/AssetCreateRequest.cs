@@ -7,6 +7,9 @@ namespace HuduDotNet.Models.Assets;
 /// </summary>
 public class AssetCreateRequest
 {
+    /// <summary>
+    /// The <see cref="Asset"/> to create
+    /// </summary>
     [JsonPropertyName("asset")]
     public AssetCreate Asset { get; set; } = new();
 }

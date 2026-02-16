@@ -10,8 +10,7 @@
     
     <!-- Version -->
     <PropertyGroup>
-        <VersionPrefix>0.0.1</VersionPrefix>
-        <VersionSuffix>beta</VersionSuffix>
+        <VersionPrefix>0.0.2</VersionPrefix>
     </PropertyGroup>
     
     <!-- NuGet Properties -->
@@ -47,6 +46,11 @@
         <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.3" />
         <PackageReference Include="Polly" Version="8.6.5" />
         <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.103" PrivateAssets="All" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+        <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
     </ItemGroup>
 
 </Project>

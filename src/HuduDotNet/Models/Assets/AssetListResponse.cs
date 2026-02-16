@@ -7,6 +7,9 @@ namespace HuduDotNet.Models.Assets;
 /// </summary>
 public sealed class AssetListResponse
 {
+    /// <summary>
+    /// The list of <see cref="Assets"/>
+    /// </summary>
     [JsonPropertyName("assets")]
     public List<Asset> Assets { get; set; } = new();
 }

@@ -64,7 +64,27 @@ public class MyService(IHuduClient huduClient)
 }
 ```
 
+Full appsettings.json reference:
+
+```json
+{
+  "Hudu": {
+    "BaseUrl": "https://your-hudu-instance.com",
+    "ApiKey": "your-api-key",
+    "TimeoutSeconds": 30,
+    "EnableRetry": true,
+    "MaxRetryAttempts": 3,
+    "RetryDelaySeconds": 1
+  }
+}
+```
+
 ## Release Notes
+
+### v.0.0.2
+
+- Added AssetLayouts
+- Added full appsettings.json settings reference
 
 ### v0.0.1-beta
 
